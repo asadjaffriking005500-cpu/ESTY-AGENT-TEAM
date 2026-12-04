@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Etsy Empire</string>
+    <string name="brand_full_name">Etsy Empire AI</string>
+    <string name="brand_tagline">Autonomous Commerce OS</string>
+    <string name="demo_mode_banner">DEMO DATA — Simulated storefront metrics. Connect Etsy OAuth2 &amp; an AI provider to activate live operations.</string>
+    <string name="ai_provider_disconnected_note">AI Provider Disconnected — Schema &amp; task pipeline ready. No simulated AI responses.</string>
+    <string name="etsy_disconnected_note">Etsy Store Disconnected — OAuth2 credentials not configured.</string>
+</resources>

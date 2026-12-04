@@ -1,0 +1,6 @@
+{
+  "name": "Etsy Empire AI",
+  "description": "Modular multi-agent AI Etsy business management dashboard with SQLite persistence, analytics, and human-in-the-loop approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
